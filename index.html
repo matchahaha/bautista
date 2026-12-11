@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f4f0">
+  <title>TabangKicks — Find your next favorite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <a class="brand" href="#home" aria-label="TabangKicks home"><span class="brand-mark">T</span><span>tabang<span class="brand-light">kicks</span></span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="#home" data-section="home">Home</a>
+      <a href="#location" data-section="location">Location</a>
+      <a href="#shop" data-section="shop">Shop</a>
+      <a href="#profile" data-section="profile">Profile</a>
+      <a href="#contact" data-section="contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="profile-shortcut" aria-label="Go to profile">♙</button>
+      <button class="cart-button" id="cart-open" aria-label="Open shopping cart">Bag <span id="cart-count">0</span></button>
+      <button class="admin-link" id="admin-open">Admin ↗</button>
+    </div>
+  </header>
+
+  <main id="storefront">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT STEP STARTS HERE</p>
+        <h1>Good shoes.<br><span>Great moves.</span></h1>
+        <p class="hero-description">Find your stride with handpicked kicks for every day, every mood, and every version of you.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#shop">Explore the collection <span>↗</span></a><a href="#location" class="text-link">Visit our shop <span>→</span></a></div>
+        <div class="hero-note"><span class="avatars">✦</span><span>Made for everyday moves <b>·</b> Loved in the Philippines</span></div>
+      </div>
+      <div class="hero-art" aria-label="Featured sneaker">
+        <div class="hero-orbit"></div>
+        <span class="hero-sticker">FRESH<br>FINDS <span>✳</span></span>
+        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=85" alt="Bright red athletic sneaker">
+        <div class="hero-caption"><span>THE EVERYDAY ICON</span><strong>Move your way.</strong></div>
+      </div>
+      <div class="hero-scroll"><span>01</span><i></i><span>SCROLL TO DISCOVER</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Store highlights"><div>GOOD ENERGY ONLY <span>✳</span> FRESH KICKS, ALWAYS <span>✳</span> FIND YOUR EVERYDAY PAIR <span>✳</span> GOOD ENERGY ONLY <span>✳</span> FRESH KICKS, ALWAYS <span>✳</span></div></section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE LINEUP / 2026</p><h2>Find your <span>pair.</span></h2></div>
+        <p class="section-intro">The good stuff, all in one place. Find a pair that feels like you.</p>
+      </div>
+      <div class="shop-toolbar">
+        <div class="category-filters" id="category-filters" aria-label="Filter by category">
+          <button class="filter-chip active" data-category="All">All pairs <span>10</span></button>
+          <button class="filter-chip" data-category="Lifestyle">Lifestyle</button>
+          <button class="filter-chip" data-category="Running">Running</button>
+          <button class="filter-chip" data-category="Basketball">Basketball</button>
+          <button class="filter-chip" data-category="Skate">Skate</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="product-search" type="search" placeholder="Find your pair..." aria-label="Search shoes"></label>
+      </div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="empty-products">No pairs found. Try another search or category.</div>
+    </section>
+
+    <section class="story-section" id="location">
+      <div class="story-image"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1100&q=80" alt="Bright, welcoming retail shop interior"><span class="image-tag">COME SAY HI <span>↗</span></span></div>
+      <div class="story-copy"><p class="eyebrow">MORE THAN JUST A STORE</p><h2>Good people.<br><span>Good pairs.</span></h2><p>We believe the right pair can change your whole day. TabangKicks is your neighborhood spot for feel-good sneakers, friendly service, and a little extra inspiration.</p><div class="store-details"><div><span class="detail-icon">⌖</span><p><b>Find us</b><br>123 Mabini Street, Makati City</p></div><div><span class="detail-icon">◷</span><p><b>Drop by</b><br>Monday – Saturday, 10 AM – 8 PM</p></div></div><a class="button button-outline" href="https://maps.google.com/?q=Makati+City" target="_blank" rel="noreferrer">Get directions <span>↗</span></a></div>
+    </section>
+
+    <section class="profile-section section-wrap" id="profile">
+      <div class="profile-title"><div><p class="eyebrow">YOUR TABANGKICKS ACCOUNT</p><h2>Your orders, <span>your way.</span></h2></div><p>Enter the name you used at checkout to find your recent orders.</p></div>
+      <form class="profile-form" id="profile-form"><label for="profile-name">Your name</label><input id="profile-name" type="text" placeholder="e.g. Alex Santos" required><button class="button button-dark" type="submit">Find my orders <span>→</span></button></form>
+      <div class="profile-orders" id="profile-orders"></div>
+    </section>
+
+    <section class="contact-section" id="contact"><div><p class="eyebrow">WE'RE HERE FOR YOU</p><h2>Questions? <span>Let's talk.</span></h2><p>Need help finding your size or checking on an order? Our friendly team is happy to help.</p></div><a class="contact-email" href="mailto:hello@tabangkicks.ph">hello@tabangkicks.ph <span>↗</span></a></section>
+  </main>
+
+  <main class="admin-login hidden" id="admin-login">
+    <section class="login-card">
+      <a class="brand login-brand" href="#home" id="login-store-link"><span class="brand-mark">T</span><span>tabang<span class="brand-light">kicks</span></span></a>
+      <p class="eyebrow">STORE WORKSPACE</p>
+      <h1>Welcome <span>back.</span></h1>
+      <p class="login-description">Sign in with your admin account to manage orders and sales.</p>
+      <form id="admin-login-form">
+        <label for="admin-username">Username</label>
+        <input id="admin-username" name="username" type="text" autocomplete="username" placeholder="Enter your username" required>
+        <label for="admin-password">Password</label>
+        <input id="admin-password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required>
+        <p class="login-error hidden" id="login-error" role="alert">Username or password is incorrect.</p>
+        <button class="button button-dark login-submit" type="submit">Sign in <span>→</span></button>
+      </form>
+      <p class="login-demo">Demo login: <strong>admin</strong> / <strong>kicks2026</strong></p>
+      <button class="login-back" id="login-back">← Back to the storefront</button>
+    </section>
+  </main>
+
+  <main class="admin-app hidden" id="admin-app">
+    <aside class="admin-sidebar">
+      <a class="brand admin-brand" href="#home" id="admin-brand"><span class="brand-mark">T</span><span>tabang<span class="brand-light">kicks</span></span></a>
+      <p class="sidebar-label">WORKSPACE</p>
+      <nav class="admin-nav" aria-label="Admin navigation">
+        <button class="admin-nav-item active" data-view="overview"><span>▦</span> Overview</button>
+        <button class="admin-nav-item" data-view="orders"><span>☷</span> Orders <b class="nav-count" id="pending-count">0</b></button>
+        <button class="admin-nav-item" data-view="products"><span>◇</span> Products</button>
+        <button class="admin-nav-item" data-view="sales"><span>↗</span> Sales</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="admin-avatar">TK</div><div><strong>Store admin</strong><small>TabangKicks</small></div><span class="online-dot"></span></div>
+    </aside>
+    <div class="admin-content">
+      <header class="admin-topbar"><div class="admin-breadcrumb">TabangKicks <span>/</span> <b id="admin-breadcrumb">Overview</b></div><div class="topbar-actions"><span class="live-status"><i></i> Store is live</span><button class="view-store-button" id="view-store">↗ <span>View store</span></button><button class="logout-button" id="admin-logout">Log out</button></div></header>
+      <section class="admin-view" id="admin-view"></section>
+    </div>
+  </main>
+
+  <div class="overlay hidden" id="cart-overlay">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div class="drawer-header"><div><p class="eyebrow">YOUR GOOD FINDS</p><h2 id="cart-title">Your bag <span id="drawer-count">(0)</span></h2></div><button class="close-button" data-close-cart aria-label="Close cart">×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <form class="checkout-form" id="checkout-form">
+        <div class="cart-total"><span>Subtotal</span><strong id="cart-total">₱0</strong></div>
+        <p class="checkout-note">Shipping details are collected by our team after you place your order.</p>
+        <label for="customer-name">Your name</label><input id="customer-name" name="name" required placeholder="Name for your order">
+        <label for="customer-phone">Mobile number</label><input id="customer-phone" name="phone" type="tel" required placeholder="09XX XXX XXXX">
+        <button class="button button-dark checkout-button" type="submit">Place order <span>→</span></button>
+      </form>
+    </aside>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">T</span><span>tabang<span class="brand-light">kicks</span></span></a><span>Good shoes for wherever life takes you.</span><span>© 2026 TabangKicks</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
